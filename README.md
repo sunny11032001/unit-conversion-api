@@ -1,7 +1,5 @@
 # unit-conversion-api
 
-# Unit Conversion API
-
 ## Overview
 
 This is an ASP.NET Core Web API that performs unit conversions between different measurement units.
